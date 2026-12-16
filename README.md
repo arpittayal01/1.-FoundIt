@@ -2,15 +2,18 @@
 
 A full-stack MERN web application designed to help college students report lost belongings, discover found items, and reconnect items with their owners through a centralized campus platform.
 
-🌐 **Live Demo:** https://1-found-it.vercel.app  
-⚙️ **Backend API:** https://foundit-backend-dmqk.onrender.com  
-📦 **GitHub Repository:** https://github.com/arpittayal01/1.-FoundIt
+
+
+🌐 **Live Demo:** [https://1-found-it.vercel.app](https://1-found-it.vercel.app)\
+⚙️ **Backend API:** [https://foundit-backend-dmqk.onrender.com](https://foundit-backend-dmqk.onrender.com)\
+📦 **GitHub Repository:** [https://github.com/arpittayal01/1.-FoundIt](https://github.com/arpittayal01/1.-FoundIt)
 
 ---
 
 ## ✨ Features
 
 ### Core Functionality
+
 - 🔍 Browse and search reported lost and found items.
 - 📋 Report lost or found belongings.
 - 🖼️ Upload item images using Cloudinary.
@@ -19,6 +22,7 @@ A full-stack MERN web application designed to help college students report lost 
 - 📌 Track item and claim status.
 
 ### User Features
+
 - 🔐 User registration and login.
 - 👤 Personal dashboard.
 - 🗂️ Manage posted items.
@@ -27,6 +31,7 @@ A full-stack MERN web application designed to help college students report lost 
 - 📊 View platform statistics.
 
 ### Security
+
 - JWT-based authentication.
 - Protected routes.
 - Password hashing.
@@ -35,6 +40,7 @@ A full-stack MERN web application designed to help college students report lost 
 - Ownership verification.
 
 ### User Experience
+
 - 📱 Responsive design for desktop, tablet, and mobile.
 - 🎨 Modern interface with dark and light themes.
 - 🔔 Toast notifications.
@@ -44,21 +50,20 @@ A full-stack MERN web application designed to help college students report lost 
 
 ## 🛠️ Technology Stack
 
-| Layer | Technologies |
-|---|---|
-| Frontend | React, Vite, Tailwind CSS |
-| Backend | Node.js, Express.js |
-| Database | MongoDB Atlas, Mongoose |
-| Authentication | JWT, bcryptjs |
-| API Requests | Axios |
-| Image Storage | Cloudinary |
-| Deployment | Vercel, Render |
+| Layer          | Technologies              |
+| -------------- | ------------------------- |
+| Frontend       | React, Vite, Tailwind CSS |
+| Backend        | Node.js, Express.js       |
+| Database       | MongoDB Atlas, Mongoose   |
+| Authentication | JWT, bcryptjs             |
+| API Requests   | Axios                     |
+| Image Storage  | Cloudinary                |
+| Deployment     | Vercel, Render            |
 
 ---
 
 ## 📁 Project Structure
-
-```text
+```
 FoundIt/
 ├── client/
 │   ├── public/
@@ -87,27 +92,25 @@ FoundIt/
 ## ⚙️ Run Locally
 
 ### Prerequisites
+
 - Node.js
 - MongoDB Atlas account
 - Cloudinary account
 
 ### 1. Clone the repository
-
-```bash
+```
 git clone https://github.com/arpittayal01/1.-FoundIt.git
 cd 1.-FoundIt
 ```
 
 ### 2. Backend Setup
-
-```bash
+```
 cd server
 npm install
 ```
 
 Create a `.env` file inside the server folder:
-
-```env
+```
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret
@@ -119,8 +122,7 @@ CLOUDINARY_API_SECRET=your_api_secret
 ```
 
 Start the backend:
-
-```bash
+```
 node server.js
 ```
 
@@ -129,21 +131,18 @@ Backend runs at `http://localhost:5000`.
 ### 3. Frontend Setup
 
 Open another terminal:
-
-```bash
+```
 cd client
 npm install
 ```
 
 Create a `.env` file inside the client folder:
-
-```env
+```
 VITE_API_URL=http://localhost:5000/api
 ```
 
 Start the frontend:
-
-```bash
+```
 npm run dev
 ```
 
@@ -153,14 +152,16 @@ Frontend runs at `http://localhost:5173`.
 
 ## 🚀 Deployment
 
-| Component | Platform |
-|---|---|
-| Frontend | Vercel |
-| Backend | Render |
-| Database | MongoDB Atlas |
-| Image Storage | Cloudinary |
+| Component     | Platform      |
+| ------------- | ------------- |
+| Frontend      | Vercel        |
+| Backend       | Render        |
+| Database      | MongoDB Atlas |
+| Image Storage | Cloudinary    |
 
 The frontend uses `VITE_API_URL` to communicate with the backend API.
+
+
 
 The backend uses `CLIENT_URL` to allow requests from the deployed frontend.
 
@@ -168,22 +169,24 @@ The backend uses `CLIENT_URL` to allow requests from the deployed frontend.
 
 ## 🔌 Main API Routes
 
-| Method | Endpoint | Purpose |
-|---|---|---|
-| POST | `/api/auth/register` | Register a user |
-| POST | `/api/auth/login` | User login |
-| GET | `/api/items` | Fetch items |
-| GET | `/api/items/stats` | Fetch platform statistics |
-| POST | `/api/items` | Report an item |
-| GET | `/api/items/my` | Fetch user's posts |
-| POST | `/api/claims/:itemId` | Submit a claim |
-| GET | `/api/claims/my/all` | Fetch user's claims |
+| Method | Endpoint              | Purpose                   |
+| ------ | --------------------- | ------------------------- |
+| POST   | `/api/auth/register`  | Register a user           |
+| POST   | `/api/auth/login`     | User login                |
+| GET    | `/api/items`          | Fetch items               |
+| GET    | `/api/items/stats`    | Fetch platform statistics |
+| POST   | `/api/items`          | Report an item            |
+| GET    | `/api/items/my`       | Fetch user's posts        |
+| POST   | `/api/claims/:itemId` | Submit a claim            |
+| GET    | `/api/claims/my/all`  | Fetch user's claims       |
 
 ---
 
 ## 🎯 Project Objective
 
 The main objective of FoundIt is to simplify the lost and found process within college campuses.
+
+
 
 Instead of relying on notice boards or word of mouth, students can use one centralized platform to report belongings, search listings, and claim items.
 
@@ -193,7 +196,11 @@ Instead of relying on notice boards or word of mouth, students can use one centr
 
 **Arpit Tayal**
 
+
+
 Project: FoundIt — Smart Campus Lost & Found Portal
+
+
 
 **Designed & Customized by Arpit Tayal**
 
