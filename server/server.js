@@ -61,5 +61,9 @@ const startServer = async () => {
     process.exit(1);
   }
 };
+app.use((err, req, res, next) => {
+  console.error('UPLOAD ERROR:', err);
+  res.status(500).json({ message: err.message || 'Server error' });
+});
 
 startServer();
